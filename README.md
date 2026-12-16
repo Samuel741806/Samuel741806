@@ -29,7 +29,7 @@
 
 I'm an aspiring developer who enjoys learning by building. I’m interested in creating useful, understandable software and improving through real-world projects.
 
-- 🔭 **Currently building:** [Sentinel-Ai](https://github.com/Samuel741806/Sentinel-Ai)
+- 🔭 **Currently building:** [Sentinel-Ai](https://caresetu-governmenpt-hospital-monit.vercel.app/find)
 - 🌱 **Learning mindset:** Improving my development skills one project at a time.
 - 💡 **Interested in:** Practical software, AI-powered ideas, and technology that solves everyday problems.
 - 🤝 **Open to:** Internships, beginner-friendly open-source contributions, project collaborations, and freelance opportunities.
